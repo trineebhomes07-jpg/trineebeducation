@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trineeb Education – Expert Guidance for Your Academic Future</title>
+  <meta name="description" content="Trineeb Education: Expert admission support, career counseling, study abroad assistance, and scholarship guidance to help students achieve their global academic goals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-icon">🎓</span>
+      <span class="logo-text">Trineeb <em>Education</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#why-us">Why Us</a>
+      <a href="#services">Services</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#process">Process</a>
+      <a href="#scholarships">Scholarships</a>
+      <a href="#stories">Stories</a>
+      <a href="#contact" class="nav-cta">Free Counseling</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+  </div>
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">✦ Trusted Education Consultancy</div>
+      <h1 class="hero-headline">Your Future Begins With <em>The Right Guidance</em></h1>
+      <p class="hero-sub">Expert Admission Support, Career Counseling, Study Abroad Assistance &amp; Scholarship Guidance.</p>
+      <div class="hero-badges">
+        <span>✓ Personalized Guidance</span>
+        <span>✓ Admission Assistance</span>
+        <span>✓ Scholarship Support</span>
+        <span>✓ Career Counseling</span>
+        <span>✓ Study Abroad Experts</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-gold">Book Free Counseling</a>
+        <a href="https://wa.me/1234567890" class="btn btn-outline-gold" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Now
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>5,000+</strong><span>Students Placed</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>200+</strong><span>Partner Universities</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>30+</strong><span>Countries</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>98%</strong><span>Success Rate</span></div>
+      </div>
+    </div>
+    <div class="hero-form-wrap">
+      <div class="consultation-form">
+        <div class="form-header">
+          <h3>Book Free Consultation</h3>
+          <p>Get expert guidance within 24 hours</p>
+        </div>
+        <form id="heroForm">
+          <div class="form-group">
+            <input type="text" placeholder="Full Name" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="Mobile Number" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Email Address" required />
+          </div>
+          <div class="form-group">
+            <select>
+              <option value="" disabled selected>Preferred Course</option>
+              <option>Engineering</option>
+              <option>Medical Sciences</option>
+              <option>Business &amp; Management</option>
+              <option>Data Science &amp; AI</option>
+              <option>Computer Science</option>
+              <option>Finance &amp; Accounting</option>
+              <option>Arts &amp; Design</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <select>
+              <option value="" disabled selected>Preferred Country</option>
+              <option>United States</option>
+              <option>Canada</option>
+              <option>United Kingdom</option>
+              <option>Australia</option>
+              <option>Germany</option>
+              <option>New Zealand</option>
+              <option>Ireland</option>
+              <option>Singapore</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Get Free Counseling</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHY CHOOSE US ========== -->
+<section class="section why-us" id="why-us">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Why Trineeb Education</div>
+      <h2 class="section-title">Guidance You Can <em>Trust</em></h2>
+      <p class="section-sub">We combine deep expertise with personalized support to help every student unlock their highest potential.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🏆</div>
+        <h4>Expert Education Counselors</h4>
+        <p>Certified counselors with years of experience guiding students to top global institutions.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎯</div>
+        <h4>Personalized Career Guidance</h4>
+        <p>Tailored roadmaps aligned to your strengths, aspirations, and the demands of the global job market.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🏫</div>
+        <h4>University Selection Assistance</h4>
+        <p>Strategic shortlisting of universities that match your profile, budget, and career goals.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💰</div>
+        <h4>Scholarship &amp; Financial Guidance</h4>
+        <p>We identify and help you apply for the right scholarships to make education affordable.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📋</div>
+        <h4>Visa &amp; Documentation Support</h4>
+        <p>Complete assistance with visa applications, document preparation, and SOP writing.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🔄</div>
+        <h4>End-to-End Admission Process</h4>
+        <p>From the first consultation to departure briefing — we're with you every step of the way.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">What We Offer</div>
+      <h2 class="section-title">Our <em>Services</em></h2>
+      <p class="section-sub">Comprehensive education consultancy services designed to make your academic journey seamless and successful.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🎓</div>
+        <h4>Admission Counseling</h4>
+        <p>Strategic guidance on applications, SOPs, and university shortlisting for top institutions worldwide.</p>
+        <a href="#contact" class="card-link">Get Started →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌍</div>
+        <h4>Study Abroad Guidance</h4>
+        <p>Complete support for studying internationally, from destination selection to enrollment.</p>
+        <a href="#contact" class="card-link">Get Started →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📚</div>
+        <h4>Career Counseling</h4>
+        <p>In-depth career assessment and planning to align your education with future career goals.</p>
+        <a href="#contact" class="card-link">Get Started →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💰</div>
+        <h4>Scholarship Assistance</h4>
+        <p>Research, identification, and application support for merit and need-based scholarships.</p>
+        <a href="#contact" class="card-link">Get Started →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛂</div>
+        <h4>Visa Documentation</h4>
+        <p>Expert visa consultation and documentation to ensure a smooth and stress-free approval process.</p>
+        <a href="#contact" class="card-link">Get Started →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✈️</div>
+        <h4>Pre-Departure Guidance</h4>
+        <p>Everything you need to know before you fly — accommodation, travel tips, and cultural prep.</p>
+        <a href="#contact" class="card-link">Get Started →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💼</div>
+        <h4>Internship &amp; Career Support</h4>
+        <p>Connect with global internship opportunities and career resources to launch your professional journey.</p>
+        <a href="#contact" class="card-link">Get Started →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎯</div>
+        <h4>Test Preparation</h4>
+        <p>Structured preparation guidance for IELTS, TOEFL, GRE, GMAT, SAT, and more.</p>
+        <a href="#contact" class="card-link">Get Started →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== DESTINATIONS ========== -->
+<section class="section destinations" id="destinations">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Study Destinations</div>
+      <h2 class="section-title">Where Do You Want To <em>Study?</em></h2>
+      <p class="section-sub">Choose from the world's most prestigious education destinations and top-ranked universities.</p>
+    </div>
+    <div class="dest-grid">
+      <div class="dest-card">
+        <div class="dest-flag">🇺🇸</div>
+        <div class="dest-info">
+          <h4>United States</h4>
+          <p>MIT, Harvard, Stanford &amp; more</p>
+          <span class="dest-tag">4,000+ Universities</span>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-flag">🇨🇦</div>
+        <div class="dest-info">
+          <h4>Canada</h4>
+          <p>University of Toronto, UBC &amp; more</p>
+          <span class="dest-tag">Post-Study Work Visa</span>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-flag">🇬🇧</div>
+        <div class="dest-info">
+          <h4>United Kingdom</h4>
+          <p>Oxford, Cambridge, Imperial &amp; more</p>
+          <span class="dest-tag">World-Class Education</span>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-flag">🇦🇺</div>
+        <div class="dest-info">
+          <h4>Australia</h4>
+          <p>Group of Eight Universities</p>
+          <span class="dest-tag">PR Pathway</span>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-flag">🇩🇪</div>
+        <div class="dest-info">
+          <h4>Germany</h4>
+          <p>TU Munich, Heidelberg &amp; more</p>
+          <span class="dest-tag">Low/No Tuition Fees</span>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-flag">🇳🇿</div>
+        <div class="dest-info">
+          <h4>New Zealand</h4>
+          <p>University of Auckland &amp; more</p>
+          <span class="dest-tag">Work While Studying</span>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-flag">🇮🇪</div>
+        <div class="dest-info">
+          <h4>Ireland</h4>
+          <p>Trinity College Dublin &amp; more</p>
+          <span class="dest-tag">EU Gateway</span>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-flag">🇸🇬</div>
+        <div class="dest-info">
+          <h4>Singapore</h4>
+          <p>NUS, NTU &amp; more</p>
+          <span class="dest-tag">Asia's Hub</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== COURSES ========== -->
+<section class="section courses" id="courses">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Academic Programs</div>
+      <h2 class="section-title">Courses &amp; <em>Programs</em></h2>
+      <p class="section-sub">Explore a wide range of programs at leading universities across the globe. Find the perfect fit for your career ambitions.</p>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-icon">⚙️</div>
+        <h4>Engineering</h4>
+        <p>Civil, Mechanical, Electrical, Chemical &amp; more</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🏥</div>
+        <h4>Medical Sciences</h4>
+        <p>MBBS, Nursing, Pharmacy, Biomedical</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">💼</div>
+        <h4>Business &amp; Management</h4>
+        <p>MBA, BBA, International Business</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🤖</div>
+        <h4>Data Science &amp; AI</h4>
+        <p>Machine Learning, Big Data, Analytics</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">💻</div>
+        <h4>Computer Science</h4>
+        <p>Software Engineering, Cybersecurity, Cloud</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🏨</div>
+        <h4>Hospitality Management</h4>
+        <p>Hotel, Tourism, Events Management</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">📊</div>
+        <h4>Finance &amp; Accounting</h4>
+        <p>CPA, CFA, Financial Planning</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🎨</div>
+        <h4>Arts &amp; Design</h4>
+        <p>Graphic Design, Architecture, Fine Arts</p>
+      </div>
+    </div>
+    <div class="section-cta">
+      <a href="#contact" class="btn btn-gold">Explore All Courses</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ADMISSION PROCESS ========== -->
+<section class="section process" id="process">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">Your Admission <em>Journey</em></h2>
+      <p class="section-sub">A clear, step-by-step process designed to take you from aspiration to acceptance with complete expert support.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="tl-marker"><span>01</span></div>
+        <div class="tl-content">
+          <h4>Free Consultation</h4>
+          <p>Start with a no-obligation session to understand your academic background, goals, and preferences.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-marker"><span>02</span></div>
+        <div class="tl-content">
+          <h4>Profile Assessment</h4>
+          <p>Comprehensive evaluation of your academic records, test scores, and extracurricular achievements.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-marker"><span>03</span></div>
+        <div class="tl-content">
+          <h4>University Selection</h4>
+          <p>Curated shortlist of universities that match your profile, budget, and career aspirations.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-marker"><span>04</span></div>
+        <div class="tl-content">
+          <h4>Application Submission</h4>
+          <p>Expert assistance with applications, SOPs, LORs, and essays for maximum impact.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-marker"><span>05</span></div>
+        <div class="tl-content">
+          <h4>Documentation Support</h4>
+          <p>Complete guidance on arranging and verifying all required documents for a smooth process.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-marker"><span>06</span></div>
+        <div class="tl-content">
+          <h4>Admission Confirmation</h4>
+          <p>We help you evaluate and accept the best offer from your shortlisted universities.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-marker"><span>07</span></div>
+        <div class="tl-content">
+          <h4>Visa Processing</h4>
+          <p>Full support with student visa applications, interview preparation, and financial documentation.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-marker"><span>08</span></div>
+        <div class="tl-content">
+          <h4>Departure Assistance</h4>
+          <p>Pre-departure briefing covering accommodation, travel, banking, and settling in your new country.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SCHOLARSHIPS ========== -->
+<section class="section scholarships" id="scholarships">
+  <div class="container">
+    <div class="scholarship-inner">
+      <div class="scholarship-text">
+        <div class="section-tag">Financial Aid</div>
+        <h2 class="section-title">Scholarship <em>Assistance</em></h2>
+        <p class="scholarship-lead">Unlock scholarship opportunities and reduce your education costs with expert guidance from Trineeb Education.</p>
+        <p>Our scholarship specialists research hundreds of funding programs to identify the best opportunities for your profile, budget, and destination country.</p>
+        <a href="#contact" class="btn btn-gold" style="margin-top:1.5rem;">Explore Scholarships</a>
+      </div>
+      <div class="scholarship-cards">
+        <div class="schol-card">
+          <div class="schol-icon">🏅</div>
+          <h4>Merit Scholarships</h4>
+          <p>Awarded for outstanding academic performance, leadership, and extracurricular excellence.</p>
+        </div>
+        <div class="schol-card">
+          <div class="schol-icon">🤝</div>
+          <h4>Need-Based Scholarships</h4>
+          <p>Financial aid programs designed to support students who need assistance to fund their education.</p>
+        </div>
+        <div class="schol-card">
+          <div class="schol-icon">🏫</div>
+          <h4>University Scholarships</h4>
+          <p>Institution-specific scholarships from 200+ partner universities across 30+ countries.</p>
+        </div>
+        <div class="schol-card">
+          <div class="schol-icon">🏛️</div>
+          <h4>Government Funding</h4>
+          <p>National and international government-sponsored grants and funding programs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SUCCESS STORIES ========== -->
+<section class="section stories" id="stories">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Student Success</div>
+      <h2 class="section-title">Success <em>Stories</em></h2>
+      <p class="section-sub">Real students, real results. Hear from those who achieved their dreams with Trineeb Education.</p>
+    </div>
+    <div class="stories-grid">
+      <div class="story-card">
+        <div class="quote-mark">"</div>
+        <p class="story-text">Trineeb Education helped me secure a full scholarship at the University of Toronto. Their guidance was thorough, personal, and incredibly effective. I couldn't have done it without them.</p>
+        <div class="story-author">
+          <div class="author-avatar">A</div>
+          <div class="author-info">
+            <strong>Aisha Malik</strong>
+            <span>MSc Computer Science</span>
+            <span class="uni">University of Toronto, Canada</span>
+          </div>
+        </div>
+      </div>
+      <div class="story-card">
+        <div class="quote-mark">"</div>
+        <p class="story-text">From university selection to visa approval, Trineeb handled everything professionally. I'm now pursuing my MBA at a top UK university with a scholarship I didn't even know I qualified for.</p>
+        <div class="story-author">
+          <div class="author-avatar">R</div>
+          <div class="author-info">
+            <strong>Rahul Sharma</strong>
+            <span>MBA – Finance</span>
+            <span class="uni">University of Manchester, UK</span>
+          </div>
+        </div>
+      </div>
+      <div class="story-card">
+        <div class="quote-mark">"</div>
+        <p class="story-text">The counselors at Trineeb Education truly understood my goals. They matched me with the perfect program in Australia and supported me throughout the entire visa process.</p>
+        <div class="story-author">
+          <div class="author-avatar">S</div>
+          <div class="author-info">
+            <strong>Sara Al-Hassan</strong>
+            <span>BEng Mechanical Engineering</span>
+            <span class="uni">University of Melbourne, Australia</span>
+          </div>
+        </div>
+      </div>
+      <div class="story-card">
+        <div class="quote-mark">"</div>
+        <p class="story-text">I was confused about which country and program to choose. Trineeb Education's team provided a clear, personalized plan and I'm now studying Data Science at a top German university — for free!</p>
+        <div class="story-author">
+          <div class="author-avatar">K</div>
+          <div class="author-info">
+            <strong>Kabir Nwosu</strong>
+            <span>MSc Data Science</span>
+            <span class="uni">TU Munich, Germany</span>
+          </div>
+        </div>
+      </div>
+      <div class="story-card">
+        <div class="quote-mark">"</div>
+        <p class="story-text">Their scholarship team found me a merit award I had no idea existed. With their SOP guidance and interview prep, I got accepted into my dream university in the USA on the first try.</p>
+        <div class="story-author">
+          <div class="author-avatar">P</div>
+          <div class="author-info">
+            <strong>Priya Verma</strong>
+            <span>BS Computer Science</span>
+            <span class="uni">University of Illinois, USA</span>
+          </div>
+        </div>
+      </div>
+      <div class="story-card">
+        <div class="quote-mark">"</div>
+        <p class="story-text">Trineeb Education turned my study abroad dream into reality. Their end-to-end support — from documentation to pre-departure — made the entire experience stress-free and exciting.</p>
+        <div class="story-author">
+          <div class="author-avatar">M</div>
+          <div class="author-info">
+            <strong>Mohammed Al-Farsi</strong>
+            <span>BBA International Business</span>
+            <span class="uni">NUS Business School, Singapore</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== UNIVERSITY PARTNERS ========== -->
+<section class="section partners" id="partners">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Our Network</div>
+      <h2 class="section-title">University <em>Partners</em></h2>
+      <p class="section-sub">We maintain strong relationships with 200+ leading universities and institutions across 30+ countries.</p>
+    </div>
+    <div class="partners-grid">
+      <div class="partner-logo">MIT</div>
+      <div class="partner-logo">Harvard</div>
+      <div class="partner-logo">Oxford</div>
+      <div class="partner-logo">Cambridge</div>
+      <div class="partner-logo">Stanford</div>
+      <div class="partner-logo">Toronto</div>
+      <div class="partner-logo">Melbourne</div>
+      <div class="partner-logo">TU Munich</div>
+      <div class="partner-logo">NUS</div>
+      <div class="partner-logo">Imperial</div>
+      <div class="partner-logo">UBC</div>
+      <div class="partner-logo">Edinburgh</div>
+      <div class="partner-logo">Auckland</div>
+      <div class="partner-logo">Trinity Dublin</div>
+      <div class="partner-logo">UCLA</div>
+      <div class="partner-logo">McGill</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Common Questions</div>
+      <h2 class="section-title">Frequently Asked <em>Questions</em></h2>
+      <p class="section-sub">Everything you need to know about studying abroad and working with Trineeb Education.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          How do I start the application process with Trineeb Education?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Simply book a free consultation session through our website or WhatsApp. Our counselors will evaluate your profile, discuss your goals, and create a personalized roadmap for your admission journey.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Which country is best for studying abroad?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>The best country depends on your field of study, budget, career goals, and post-study work preferences. The USA and UK offer prestige; Canada and Australia offer immigration pathways; Germany offers near-zero tuition. Our counselors help you decide based on your unique situation.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          What scholarships are available for international students?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>There are thousands of scholarships available including merit-based, need-based, country-specific, university-funded, and government-sponsored programs. Our scholarship team will identify the best opportunities matching your academic profile and financial need.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          How long does the admission process typically take?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>The timeline varies by country and university, but typically ranges from 3 to 9 months. We recommend starting at least 9–12 months before your intended intake to allow adequate preparation time for tests, applications, and visa processing.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Do I need IELTS or TOEFL to study abroad?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Most universities in English-speaking countries require proof of English proficiency through IELTS, TOEFL, or PTE. Some universities and countries (like Germany) may have alternative or waived requirements. We guide you on the exact requirements for your target institutions.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Can Trineeb Education help with student visa applications?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Absolutely. Our visa specialists assist with document preparation, financial statements, visa application forms, and interview coaching to maximize your chances of a successful student visa approval.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Is there a fee for your consultancy services?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Your initial consultation is completely free. We offer transparent, competitive service packages tailored to your needs. Our counselors will explain all costs upfront — no hidden fees, ever.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-visual">
+        <div class="about-badge-box">
+          <div class="about-big-num">10+</div>
+          <div class="about-big-label">Years of Excellence</div>
+        </div>
+        <div class="about-dots"></div>
+      </div>
+      <div class="about-text">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Trineeb <em>Education</em></h2>
+        <p class="about-lead">Trineeb Education is committed to empowering students through expert educational guidance, helping them secure admissions in top institutions and build successful careers globally.</p>
+        <p>Founded with a vision to bridge the gap between ambitious students and world-class educational opportunities, we bring years of expertise, deep institutional connections, and a genuine passion for student success.</p>
+        <p>Our team of certified counselors has guided over 5,000 students across 30+ countries, with a 98% success rate in admission and visa processing.</p>
+        <div class="about-values">
+          <div class="value-item"><span>✓</span> Student-First Approach</div>
+          <div class="value-item"><span>✓</span> Transparent Process</div>
+          <div class="value-item"><span>✓</span> Certified Counselors</div>
+          <div class="value-item"><span>✓</span> Proven Track Record</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BOOK COUNSELING ========== -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-text">
+        <div class="section-tag">Get Started</div>
+        <h2 class="section-title">Take The First Step Towards <em>Your Dream Career</em></h2>
+        <p>Book your free counseling session today and let our expert team craft your personalized path to academic and professional success.</p>
+        <div class="contact-perks">
+          <div class="perk">✓ Free, No-Obligation Consultation</div>
+          <div class="perk">✓ Expert Counselors Available 7 Days</div>
+          <div class="perk">✓ Response Within 24 Hours</div>
+          <div class="perk">✓ Personalized Study Plan</div>
+        </div>
+        <div class="contact-reach">
+          <a href="https://wa.me/1234567890" class="reach-item" target="_blank" rel="noopener">
+            <span class="reach-icon">💬</span>
+            <span>WhatsApp Us</span>
+          </a>
+          <a href="tel:+1234567890" class="reach-item">
+            <span class="reach-icon">📞</span>
+            <span>+1 234 567 890</span>
+          </a>
+          <a href="mailto:info@trineeb.com" class="reach-item">
+            <span class="reach-icon">✉️</span>
+            <span>info@trineeb.com</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form id="contactForm" class="contact-form">
+          <h3>Book Free Counseling Session</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-name">Full Name</label>
+              <input type="text" id="cf-name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-phone">Mobile Number</label>
+              <input type="tel" id="cf-phone" placeholder="Your mobile number" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-email">Email Address</label>
+            <input type="email" id="cf-email" placeholder="Your email address" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-course">Preferred Course</label>
+              <select id="cf-course">
+                <option value="" disabled selected>Select a course</option>
+                <option>Engineering</option>
+                <option>Medical Sciences</option>
+                <option>Business &amp; Management</option>
+                <option>Data Science &amp; AI</option>
+                <option>Computer Science</option>
+                <option>Hospitality Management</option>
+                <option>Finance &amp; Accounting</option>
+                <option>Arts &amp; Design</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cf-country">Preferred Country</label>
+              <select id="cf-country">
+                <option value="" disabled selected>Select a country</option>
+                <option>United States</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>Australia</option>
+                <option>Germany</option>
+                <option>New Zealand</option>
+                <option>Ireland</option>
+                <option>Singapore</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-msg">Message (Optional)</label>
+            <textarea id="cf-msg" rows="3" placeholder="Any specific questions or goals?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Book Free Counseling Session</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">🎓 Trineeb <em>Education</em></div>
+        <p>Empowering students to achieve academic excellence and build successful global careers through expert guidance and personalized support.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook" class="social-btn">f</a>
+          <a href="#" aria-label="Instagram" class="social-btn">in</a>
+          <a href="#" aria-label="LinkedIn" class="social-btn">li</a>
+          <a href="#" aria-label="YouTube" class="social-btn">yt</a>
+          <a href="https://wa.me/1234567890" aria-label="WhatsApp" class="social-btn whatsapp-btn" target="_blank" rel="noopener">wa</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Admission Counseling</a></li>
+          <li><a href="#services">Study Abroad Guidance</a></li>
+          <li><a href="#services">Career Counseling</a></li>
+          <li><a href="#services">Scholarship Assistance</a></li>
+          <li><a href="#services">Visa Documentation</a></li>
+          <li><a href="#services">Test Preparation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Destinations</h5>
+        <ul>
+          <li><a href="#destinations">United States</a></li>
+          <li><a href="#destinations">Canada</a></li>
+          <li><a href="#destinations">United Kingdom</a></li>
+          <li><a href="#destinations">Australia</a></li>
+          <li><a href="#destinations">Germany</a></li>
+          <li><a href="#destinations">Singapore</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul class="contact-list">
+          <li>📞 <a href="tel:+1234567890">+1 234 567 890</a></li>
+          <li>✉️ <a href="mailto:info@trineeb.com">info@trineeb.com</a></li>
+          <li>💬 <a href="https://wa.me/1234567890" target="_blank" rel="noopener">WhatsApp Us</a></li>
+          <li>📍 123 Education Street, Business District</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Trineeb Education. All rights reserved. Part of the <strong>Trineeb</strong> brand family.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- Back to Top -->
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
